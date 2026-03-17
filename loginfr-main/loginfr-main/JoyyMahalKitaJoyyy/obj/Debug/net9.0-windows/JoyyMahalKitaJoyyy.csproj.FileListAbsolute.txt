@@ -1,0 +1,85 @@
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.exe
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.deps.json
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.runtimeconfig.json
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.pdb
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.csproj.GenerateResource.cache
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.AssemblyInfoInputs.cache
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.AssemblyInfo.cs
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.csproj.CoreCompileInputs.cache
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\refint\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.pdb
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.genruntimeconfig.cache
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\ref\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.Dashboard.resources
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.Login.resources
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.RegisterStudent.resources
+C:\Users\CL2~PC11\source\repos\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.StudentList.resources
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.exe
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.deps.json
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.runtimeconfig.json
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.pdb
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.Dashboard.resources
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.Login.resources
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.RegisterStudent.resources
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.StudentList.resources
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.csproj.GenerateResource.cache
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.AssemblyInfoInputs.cache
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.AssemblyInfo.cs
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.csproj.CoreCompileInputs.cache
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\refint\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.pdb
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.genruntimeconfig.cache
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\ref\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\Google.Protobuf.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\K4os.Compression.LZ4.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\K4os.Hash.xxHash.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\MySql.Data.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\ZstdSharp.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.csproj.AssemblyReference.cache
+C:\Users\CL2~PC24\Desktop\ratrat\keni palub me\LoginFormStudent-main\LoginFormStudent-main\JoyyMahalKitaJoyyy\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMaha.25AA2879.Up2Date
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.exe
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.deps.json
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.runtimeconfig.json
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\JoyyMahalKitaJoyyy.pdb
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\Google.Protobuf.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\K4os.Compression.LZ4.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\K4os.Hash.xxHash.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\MySql.Data.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\ZstdSharp.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\bin\Debug\net9.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.csproj.AssemblyReference.cache
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.Dashboard.resources
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.Login.resources
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.RegisterStudent.resources
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.StudentList.resources
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.csproj.GenerateResource.cache
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.AssemblyInfoInputs.cache
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.AssemblyInfo.cs
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.csproj.CoreCompileInputs.cache
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMaha.25AA2879.Up2Date
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\refint\JoyyMahalKitaJoyyy.dll
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.pdb
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\JoyyMahalKitaJoyyy.genruntimeconfig.cache
+C:\Users\CL2~PC24\Desktop\loginfr-main\loginfr-main\JoyyMahalKitaJoyyy\obj\Debug\net9.0-windows\ref\JoyyMahalKitaJoyyy.dll
